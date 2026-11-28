@@ -1,0 +1,6 @@
+build/
+build.unsigned.apk
+build.aligned.apk
+*.jks
+*.keystore
+dist/
